@@ -4,10 +4,15 @@
   "private": true,
   "scripts": {
     "changeset": "changeset",
-    "version:collection": "changeset version && pnpm install --lockfile-only --ignore-scripts"
+    "version:collection": "changeset version && pnpm install --lockfile-only --ignore-scripts",
+    "prepare": "husky",
+    "commitlint": "commitlint"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.1.0"
+    "@changesets/cli": "^3.1.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7"
   },
   "packageManager": "pnpm@12.26.0"
 }

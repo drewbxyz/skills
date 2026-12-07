@@ -4,13 +4,14 @@ Versioned [Agent Skills](https://agentskills.io/) by Drew Beamer.
 
 ## Install a release
 
-Find the skill and version you want in [Releases](https://github.com/drewbxyz/skills/releases).
-Each skill has its own versions. For example, if a release is tagged
-`skill-name-v0.1.0`, install that version with:
+Each [release](https://github.com/drewbxyz/skills/releases) versions the whole
+collection. Choose the skills you want from that snapshot.
 
 ```sh
-npx skills add drewbxyz/skills@skill-name-v0.1.0 --skill skill-name
+npx skills add drewbxyz/skills@v0.1.0 --skill drew-stack
 ```
+
+See the [changelog](CHANGELOG.md) for changes in each version.
 
 ## Skills
 

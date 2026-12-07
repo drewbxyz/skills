@@ -21,3 +21,10 @@ See the [changelog](CHANGELOG.md) for changes in each version.
 - [drew-huh](skills/drew-huh/SKILL.md) clarifies the agent's previous explanation on request.
 - [drew-retro](skills/drew-retro/SKILL.md) turns observed workflow friction into recommendations.
   Use it on its own or alongside drew-stack.
+
+## Commit messages
+
+Use Conventional Commits for commits and pull request titles, for example
+`fix(drew-stack): clarify the defect workflow`. Scope is optional. Allowed
+scopes are the skill directory names, `scripts`, and `deps`. Running
+`pnpm install` enables the local commit-message hook.

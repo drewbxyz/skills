@@ -1,0 +1,30 @@
+---
+name: drew-stack
+description: Use when investigating or fixing a bug, regression, or incorrect behavior in an existing codebase.
+---
+
+# drew-stack
+
+Own the request through verification. Follow the project's instructions and use its domain terms. For debugging or review that the user wants to work through themselves, provide observations and walkthroughs. Edit only the parts they delegate.
+
+## Defect workflow
+
+Read [Fix a defect](playbooks/fix-a-defect.md) before editing.
+
+## Principles
+
+- When choosing evidence for a change or deciding what belongs in the suite, read [Make a test earn its place](principles/make-a-test-earn-its-place.md).
+- When choosing what a test should assert, read [Test behavior that must stay true](principles/test-behavior-that-must-stay-true.md).
+- When reproducing or verifying a result, read [Verify through the interface people use](principles/verify-through-the-interface-people-use.md).
+- When reusing, copying, or extending existing code, read [Audit reused behavior](principles/audit-reused-behavior.md).
+- When adding, changing, or locating a domain rule, read [Model how the work happens](principles/model-how-the-work-happens.md).
+- When code violates an existing standard, read [Fix what allowed drift](principles/fix-what-allowed-drift.md).
+
+## Completion
+
+Before claiming completion:
+
+- Verify the requested outcome through the interface the caller will use. Exercise the workflow stages that apply, inspect generated changes, and report material gaps.
+- Confirm reused behavior on the changed path was audited against current project requirements, standards, and relevant operating limits.
+
+Continue if either check exposes unfinished work. Report the outcome and supporting evidence. Distinguish successful checks, observed product failures, environment-blocked checks, and deliberately skipped checks when material. A successful authorized rerun resolves an environment-blocked check; report its eventual result. Follow project and environment escalation rules. Offline link audits establish local validity, not remote reachability. When work is delegated, review the result and its evidence before relying on either.

@@ -1,6 +1,6 @@
 ---
 name: drew-stack
-description: Use when investigating or fixing a bug, regression, or incorrect behavior in an existing codebase.
+description: Use for a request to reproduce, diagnose, or fix a reported wrong result, crash, or regression in existing behavior. Behavior-preserving refactors, cleanup, and test design belong to their own workflows.
 ---
 
 # drew-stack
@@ -9,7 +9,7 @@ Own the request through verification. Follow the project's instructions and use 
 
 ## Defect workflow
 
-Read [Fix a defect](playbooks/fix-a-defect.md) before editing.
+Use this workflow when the request identifies a mismatch between current and expected behavior. Read [Fix a defect](playbooks/fix-a-defect.md) before editing a defect.
 
 ## Principles
 

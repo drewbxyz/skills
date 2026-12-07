@@ -16,3 +16,7 @@ npx skills add drewbxyz/skills@skill-name-v0.1.0 --skill skill-name
 
 - [drew-stack](skills/drew-stack/README.md) investigates and fixes defects in
   existing code.
+  Explicit invocation also supports adding a capability.
+- [drew-huh](skills/drew-huh/SKILL.md) clarifies the agent's previous explanation on request.
+- [drew-retro](skills/drew-retro/SKILL.md) turns observed workflow friction into recommendations.
+  Use it on its own or alongside drew-stack.

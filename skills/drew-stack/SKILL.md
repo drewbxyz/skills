@@ -11,6 +11,10 @@ Own the request through verification. Follow the project's instructions and use 
 
 Use this workflow when the request identifies a mismatch between current and expected behavior. Read [Fix a defect](playbooks/fix-a-defect.md) before editing a defect.
 
+## Explicit feature workflow
+
+When the user explicitly invokes `drew-stack` for a new or changed capability, read [Add a capability](playbooks/add-a-capability.md) before editing.
+
 ## Principles
 
 - When choosing evidence for a change or deciding what belongs in the suite, read [Make a test earn its place](principles/make-a-test-earn-its-place.md).
@@ -28,3 +32,5 @@ Before claiming completion:
 - Confirm reused behavior on the changed path was audited against current project requirements, standards, and relevant operating limits.
 
 Continue if either check exposes unfinished work. Report the outcome and supporting evidence. Distinguish successful checks, observed product failures, environment-blocked checks, and deliberately skipped checks when material. A successful authorized rerun resolves an environment-blocked check; report its eventual result. Follow project and environment escalation rules. Offline link audits establish local validity, not remote reachability. When work is delegated, review the result and its evidence before relying on either.
+
+If the optional `drew-retro` skill is installed, consider it once after verification. Use its lifecycle mode when a correction, repeated failed approach, hidden dependency, or missed check exposes friction likely to recur. Keep clean tasks quiet and return any unfinished implementation or verification to the owning workflow.

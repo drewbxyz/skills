@@ -17,7 +17,8 @@ See the [changelog](CHANGELOG.md) for changes in each version.
 
 - [drew-stack](skills/drew-stack/README.md) investigates and fixes defects in
   existing code.
-  Explicit invocation also supports adding a capability.
+  Explicit invocation also supports adding a capability, refactoring without changing behavior, and configuring repository tooling.
+- [drew-demo](skills/drew-demo/SKILL.md) records a short video of a real software workflow and verifies the finished recording.
 - [drew-huh](skills/drew-huh/SKILL.md) clarifies the agent's previous explanation on request.
 - [drew-retro](skills/drew-retro/SKILL.md) turns observed workflow friction into recommendations.
   Use it on its own or alongside drew-stack.

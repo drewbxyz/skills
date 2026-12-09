@@ -1,5 +1,11 @@
 # drew-skills
 
+## 0.2.0
+
+### Minor Changes
+
+- a505f2d: Add explicit refactor and tooling workflows to drew-stack and add drew-demo for verified software recordings. Automatic drew-stack discovery remains focused on reported defects.
+
 ## 0.1.0
 
 ### Minor Changes

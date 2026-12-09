@@ -15,6 +15,14 @@ Use this workflow when the request identifies a mismatch between current and exp
 
 When the user explicitly invokes `drew-stack` for a new or changed capability, read [Add a capability](playbooks/add-a-capability.md) before editing.
 
+## Explicit refactor and tooling workflows
+
+When the user explicitly invokes `drew-stack` for behavior-preserving structural changes, use [Refactor](playbooks/refactor.md). Removing a supported capability changes behavior and uses the feature workflow.
+
+When the user explicitly invokes `drew-stack` to add or change repository development tooling, use [Configure tooling](playbooks/configure-tooling.md).
+
+Ordinary discovery remains scoped to reported defects.
+
 ## Principles
 
 - When choosing evidence for a change or deciding what belongs in the suite, read [Make a test earn its place](principles/make-a-test-earn-its-place.md).

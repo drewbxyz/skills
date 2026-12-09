@@ -12,6 +12,8 @@ Explicitly invoke `drew-stack` for a new capability to use the bundled
 [feature playbook](playbooks/add-a-capability.md). Ordinary discovery is scoped
 to reported defects.
 
+For an explicit preview, invoke `drew-stack` for a [behavior-preserving refactor](playbooks/refactor.md) or a [repository tooling change](playbooks/configure-tooling.md). Neither workflow changes ordinary discovery.
+
 Install the optional `drew-retro` skill alongside `drew-stack` to receive a
 brief retrospective when a completed task exposes repeatable friction.
 

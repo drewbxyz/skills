@@ -8,7 +8,7 @@ Each [release](https://github.com/drewbxyz/skills/releases) versions the whole
 collection. Choose the skills you want from that snapshot.
 
 ```sh
-pnpm dlx skills add drewbxyz/skills@v0.2.0 --skill drew-stack
+pnpm dlx skills add drewbxyz/skills@v0.3.0 --skill drew-stack
 ```
 
 See the [changelog](CHANGELOG.md) for changes in each version.

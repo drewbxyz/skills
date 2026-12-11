@@ -15,6 +15,7 @@ See the [changelog](CHANGELOG.md) for changes in each version.
 
 ## Skills
 
+- [drew-align](skills/drew-align/SKILL.md) gets you and the agent on the same page before building. Use it on its own or let Drew Stack call it when scope needs a decision. Confirming the brief does not start implementation.
 - [drew-stack](skills/drew-stack/README.md) investigates and fixes defects in
   existing code.
   Explicit invocation also supports adding a capability, refactoring without changing behavior, and configuring repository tooling.

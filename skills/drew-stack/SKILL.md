@@ -31,6 +31,7 @@ Ordinary discovery remains scoped to reported defects.
 
 ## Principles
 
+- When considering a temporary fix or workaround, read [Design for the fix that stays](principles/design-for-the-fix-that-stays.md).
 - When choosing evidence for a change or deciding what belongs in the suite, read [Make a test earn its place](principles/make-a-test-earn-its-place.md).
 - When choosing what a test should assert, read [Test behavior that must stay true](principles/test-behavior-that-must-stay-true.md).
 - When reproducing or verifying a result, read [Verify through the interface people use](principles/verify-through-the-interface-people-use.md).
@@ -42,7 +43,7 @@ Ordinary discovery remains scoped to reported defects.
 
 Before claiming completion:
 
-- Verify the requested outcome through the interface the caller will use. Exercise the workflow stages that apply, inspect generated changes, and report material gaps.
+- Drive the flow through the interface the caller uses and inspect the result where they see or use it. Follow [Verify through the interface people use](principles/verify-through-the-interface-people-use.md) to choose the evidence, including whether to hand off to Drew Demo. Inspect generated changes and report material gaps.
 - Confirm reused behavior on the changed path was audited against current project requirements, standards, and relevant operating limits.
 
 Continue if either check exposes unfinished work. Report the outcome and supporting evidence. Distinguish successful checks, observed product failures, environment-blocked checks, and deliberately skipped checks when material. A successful authorized rerun resolves an environment-blocked check; report its eventual result. Follow project and environment escalation rules. Offline link audits establish local validity, not remote reachability. When work is delegated, review the result and its evidence before relying on either.

@@ -6,6 +6,8 @@
 
 Verify the connected workflow needed to reach and observe the promised result. When it includes discovery, selection, mutation, and readback, discover eligible records through the caller's interface, select from those results, perform the change, and fetch the resulting state again through that interface. This checks that discovery exposes usable targets, selection supplies valid inputs, and the caller can observe the change. A focused automated check can supply this evidence if it exercises the connected stages.
 
+Choose evidence that shows the result you actually observed. When seeing the action and result unfold would materially help the user review the change, use the installed `drew-demo` skill to record the real flow, even if a video was not explicitly requested. If a recording is not useful, use lighter evidence. If recording would help but the skill or a safe recording path is unavailable, continue verification, share the best evidence available, and state the limitation. A recording complements verification; it does not replace it.
+
 When verifying a deployed service, send a representative request through the deployed interface. Choose a request that exercises the deployed path you need to verify, including authentication and data access when the caller relies on them.
 
 For diagnostics involving private data, start with a yes/no invariant or aggregate counts. Add identifiers or record details only when the question requires them and the audience is authorized to see them. When verifying access rules, also check the result as the affected user. Operator output cannot establish what that user can see.

@@ -27,6 +27,10 @@ When the user explicitly invokes `drew-stack` for behavior-preserving structural
 
 When the user explicitly invokes `drew-stack` to add or change repository development tooling, use [Configure tooling](playbooks/configure-tooling.md).
 
+## Explicit Hillclimb workflow
+
+When the user explicitly invokes `drew-stack` for sustained iteration toward a measurable target, use [Hillclimb](playbooks/hillclimb.md). If the requested improvement changes a supported capability, follow the feature workflow's scope and authorization requirements.
+
 Ordinary discovery remains scoped to reported defects.
 
 ## Principles

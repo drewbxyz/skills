@@ -1,5 +1,12 @@
 # drew-skills
 
+## 0.5.0
+
+### Minor Changes
+
+- a5e5539: Drew Stack now checks whether a substantial diff can be simplified without weakening its contract. When commits are requested, it groups the work into coherent, reviewable changes without staging unrelated edits.
+- dc4c2d6: Add Drew Stack Hillclimb for explicitly requested, measured iteration, and verify the owning checkout before capability work when the starting checkout may be wrong. Add standalone Drew Ideate for choosing the next thing to build or try.
+
 ## 0.4.0
 
 ### Minor Changes

@@ -43,10 +43,11 @@ Ordinary discovery remains scoped to reported defects.
 
 Before claiming completion:
 
+- On a nontrivial diff, check what can be removed without weakening the contract. For a review-only request, report findings without editing. When commits are part of the requested delivery, group them into reviewable changes. See [Review and deliver the diff](techniques/review-and-deliver-the-diff.md).
 - Drive the flow through the interface the caller uses and inspect the result where they see or use it. Follow [Verify through the interface people use](principles/verify-through-the-interface-people-use.md) to choose the evidence, including whether to hand off to Drew Demo. Inspect generated changes and report material gaps.
 - Confirm reused behavior on the changed path was audited against current project requirements, standards, and relevant operating limits.
 
-Continue if either check exposes unfinished work. Report the outcome and supporting evidence. Distinguish successful checks, observed product failures, environment-blocked checks, and deliberately skipped checks when material. A successful authorized rerun resolves an environment-blocked check; report its eventual result. Follow project and environment escalation rules. Offline link audits establish local validity, not remote reachability. When work is delegated, review the result and its evidence before relying on either.
+Continue if any check exposes unfinished work. Report the outcome and supporting evidence. Distinguish successful checks, observed product failures, environment-blocked checks, and deliberately skipped checks when material. A successful authorized rerun resolves an environment-blocked check; report its eventual result. Follow project and environment escalation rules. Offline link audits establish local validity, not remote reachability. When work is delegated, review the result and its evidence before relying on either.
 
 State the behavior the check proved and where it ran. When a stale checkout, snapshot, or different environment could produce a false pass, identify the checked revision or checkout, whether the task diff was present, and the interface or target used. A baseline fixture is not verification of a change. Distinguish verification in a test environment from application and verification on the intended target. For example, “The HTTP fixture returned the requested CSV rows and excluded archived records. The deployed endpoint was not exercised.”
 
